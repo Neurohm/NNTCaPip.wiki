@@ -1,10 +1,7 @@
 1. Loading a file
-
-2. Single vs Batch ROI extraction
-
-3. Single vs Batch Data Analysis
-
-4. Understanding the Data
+1. Single vs Batch ROI extraction
+1. Single vs Batch Data Analysis
+1. Understanding the Data
    *  General Fluorescence
    *  Spike Train
    *  Coactivity Index
